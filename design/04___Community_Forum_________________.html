@@ -1,0 +1,566 @@
+<!DOCTYPE html><html lang="my"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Forum — Eain Shin Ma (အိမ်ရှင်မ)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c7dbd557c841a0a3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'terracotta': '#B97860',
+        'warm-beige': '#F7EFE7',
+        'soft-brown': '#51443C',
+        'sage-green': '#71816A',
+        'light-sage': '#E7E9DC',
+        'cream': '#FFFDF9',
+        'light-gray': '#F4F3F0',
+        'border': '#E8E3DC',
+        'muted-text': '#8A8179',
+        'success': '#2F7B59',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#111F0E',
+        'warning': '#866933',
+        'warning-container': '#FFF4DC',
+        'on-warning-container': '#3A2A06',
+        'error': '#A9554F',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410002',
+        'information': '#6486A8',
+        'info-container': '#E8F0F8',
+        'on-info-container': '#15283B',
+        'light-primary': '#89503A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDE7',
+        'light-on-primary-container': '#512311',
+        'light-secondary': '#53634D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7E9DC',
+        'light-on-secondary-container': '#263422',
+        'light-surface': '#F7EFE7',
+        'light-on-surface': '#51443C',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFFDF9',
+        'light-surface-container': '#F4F3F0',
+        'light-surface-container-high': '#EFE8E0',
+        'light-on-surface-variant': '#6A5C53',
+        'light-outline': '#8A8179',
+        'light-outline-variant': '#E8E3DC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'gutter-2xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans Myanmar"', 'sans-serif'],
+        'headline': ['"Noto Sans Myanmar"', 'sans-serif'],
+        'title': ['"Noto Sans Myanmar"', 'sans-serif'],
+        'body': ['"Noto Sans Myanmar"', 'sans-serif'],
+        'label': ['"Noto Sans Myanmar"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased pb-20 md:pb-0">
+
+  <!-- Shared App Shell Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-low border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md shrink-0">
+        <div class="w-10 h-10 rounded-sm bg-light-primary flex items-center justify-center text-light-on-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cottage</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">Eain Shin Ma</span>
+          <span class="text-label-md text-light-on-surface-variant hidden sm:block" data-design-text-token="label-md">အိမ်ရှင်မ အသိုင်းအဝိုင်း</span>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-xs">
+        <a href="#home" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-lg">Home</span>
+        </a>
+        <a href="#community" aria-current="page" class="px-gutter-sm py-gutter-sm rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-lg whitespace-nowrap">
+          <span data-design-text-token="label-lg">Community</span>
+        </a>
+        <a href="#household" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-lg">Household</span>
+        </a>
+        <a href="#recipes" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-lg">Recipes</span>
+        </a>
+        <a href="#finance" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-lg">Family Finance</span>
+        </a>
+        <a href="#resources" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change whitespace-nowrap">
+          <span data-design-text-token="label-lg">Resources</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div class="hidden 2xl:flex relative items-center w-44">
+          <span class="absolute left-gutter-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">
+            <span class="material-symbols-outlined text-title-md">search</span>
+          </span>
+          <input type="search" aria-label="Search community" placeholder="ရှာဖွေပါ..." class="w-full pl-9 pr-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+        </button>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Messages" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+        </button>
+        <button type="button" aria-label="User profile" class="w-10 h-10 rounded-full overflow-hidden border border-light-outline-variant shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKSyeuj60KX7olIJF65aOEPXdjcmn70jE2bAUkl5_HELrXdr_LSKHu4xHnVRWI9ACMXQm-T3S1bXK6kN0m3O4Px56wqj7RVRU15TT5DtPr1kuWlE3bykqMHx795OpniCx_TUQdjRfEvfridwJjucolZkSHXAYKwgZgkN33I6VYo8MEQ5_lhV5R86qld4TXXnWvVfbyfKAgOiWKbbeGtZUprQjC2k6ALhrwOqMcmFw_hBwFkA" alt="သီရိ" class="w-full h-full object-cover" data-stitch-original-src="da2efee7139812a6===../../images/avatar_thiri.jpg">
+        </button>
+        <button id="open-composer-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_square</span>
+          <span class="hidden sm:inline" data-design-text-token="label-lg">ပို့စ်တင်မယ်</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3-Column Community Forum Layout -->
+  <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+    <!-- Left Sidebar (Navigation & Categories) -->
+    <aside class="hidden lg:flex lg:col-span-3 flex-col gap-gutter-xl sticky top-20">
+      <nav aria-label="Community feeds" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+        <a href="#feed" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-lg">Community Home</span>
+        </a>
+        <a href="#my-feed" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dynamic_feed</span>
+          <span data-design-text-token="label-lg">My Feed</span>
+        </a>
+        <a href="#following" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+          <span data-design-text-token="label-lg">Following</span>
+        </a>
+        <a href="#saved" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+          <span data-design-text-token="label-lg">Saved Posts</span>
+        </a>
+        <a href="#my-discussions" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">forum</span>
+          <span data-design-text-token="label-lg">My Discussions</span>
+        </a>
+      </nav>
+
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">ကဏ္ဍများ (Categories)</h2>
+        <div class="flex flex-col gap-gutter-xs">
+          <button type="button" data-category="all" class="cat-filter flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container text-light-on-surface font-label text-label-md text-left">
+            <span class="inline-flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">apps</span> <span data-design-text-token="label-md">အားလုံး</span></span>
+            <span class="text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">၄,၂၅၀</span>
+          </button>
+          <button type="button" data-category="cooking" class="cat-filter flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md text-left">
+            <span class="inline-flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">skillet</span> <span data-design-text-token="label-md">Cooking &amp; Food</span></span>
+          </button>
+          <button type="button" data-category="parenting" class="cat-filter flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md text-left">
+            <span class="inline-flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-body-lg text-light-secondary" aria-hidden="true">child_care</span> <span data-design-text-token="label-md">Parenting &amp; Children</span></span>
+          </button>
+          <button type="button" data-category="household" class="cat-filter flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md text-left">
+            <span class="inline-flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">home_work</span> <span data-design-text-token="label-md">Household Management</span></span>
+          </button>
+          <button type="button" data-category="finance" class="cat-filter flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md text-left">
+            <span class="inline-flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-body-lg text-warning" aria-hidden="true">savings</span> <span data-design-text-token="label-md">Family Finance</span></span>
+          </button>
+          <button type="button" data-category="wellness" class="cat-filter flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md text-left">
+            <span class="inline-flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-body-lg text-success" aria-hidden="true">spa</span> <span data-design-text-token="label-md">Women&#39;s Wellness</span></span>
+          </button>
+          <button type="button" data-category="business" class="cat-filter flex items-center justify-between px-gutter-md py-gutter-sm rounded-sm text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md text-left">
+            <span class="inline-flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-body-lg text-information" aria-hidden="true">storefront</span> <span data-design-text-token="label-md">Home Business</span></span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Main Discussion Feed -->
+    <main class="lg:col-span-6 flex flex-col gap-gutter-lg">
+
+      <!-- Quick Post Composer Trigger Card -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKSyeuj60KX7olIJF65aOEPXdjcmn70jE2bAUkl5_HELrXdr_LSKHu4xHnVRWI9ACMXQm-T3S1bXK6kN0m3O4Px56wqj7RVRU15TT5DtPr1kuWlE3bykqMHx795OpniCx_TUQdjRfEvfridwJjucolZkSHXAYKwgZgkN33I6VYo8MEQ5_lhV5R86qld4TXXnWvVfbyfKAgOiWKbbeGtZUprQjC2k6ALhrwOqMcmFw_hBwFkA" alt="သီရိ" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="da2efee7139812a6===../../images/avatar_thiri.jpg">
+          <button id="quick-compose-input" type="button" class="flex-1 text-left px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant text-body-md text-light-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="body-md">ဒီနေ့ ဘာတွေ မျှဝေချင်ပါသလဲ၊ မေးမြန်းချင်ပါသလဲ...</span>
+          </button>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <div class="flex items-center gap-gutter-md">
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">image</span>
+              <span data-design-text-token="label-md">ဓာတ်ပုံ</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">poll</span>
+              <span data-design-text-token="label-md">မဲခွဲမေးခွန်း</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md text-information" aria-hidden="true">visibility_off</span>
+              <span data-design-text-token="label-md">အမည်မဖော်ဘဲမေးရန်</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horizontal Sort Tabs -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md px-gutter-lg pt-gutter-md">
+        <div role="tablist" aria-label="Sort discussions" class="flex items-center gap-gutter-xl overflow-x-auto">
+          <button role="tab" aria-selected="true" class="pb-gutter-md border-b-2 border-light-primary text-light-primary font-label text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">လူကြိုက်များသော</span>
+          </button>
+          <button role="tab" aria-selected="false" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">နောက်ဆုံးတင်ထားသော</span>
+          </button>
+          <button role="tab" aria-selected="false" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap">
+            <span data-design-text-token="label-lg">မဖြေရသေးသော မေးခွန်းများ</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Post 1: Cooking Question with Photo -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJC0kde5dYv_NtQ8eisNAFEH_MJO3xQYvy-7AxARPIkHmCPj7v_4cKv172L5RHTiokBl6aZ0e8AlCZPZFRoaQgp6o7QVn6nwBiGtC4-xrYYTulc9n67VJpjKoftyL0AcJ8KzUIwMR1g29qEff-IjyNIPTDRQi5pK9UnkaobptCF5zo7G0DbEw6c79H2vQEHlrGSE6Yd8nymJzMOveBQcXdSFrGro1JLAUITrvL5WnOCBwh7XOS" alt="မေမေတစ်ယောက်" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="f98de1f8c669b3f5===../../images/avatar_maymay.jpg">
+            <div class="flex flex-col">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">မေမေတစ်ယောက်</span>
+                <span class="text-label-md text-light-on-surface-variant" data-design-text-token="label-md">@maymay_ygn</span>
+              </div>
+              <span class="text-label-md text-light-on-surface-variant" data-design-text-token="label-md">လွန်ခဲ့သော ၁၅ မိနစ်</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">Cooking &amp; Food</span>
+            <button type="button" aria-label="More options" class="p-gutter-xs rounded-sm text-light-on-surface-variant hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_horiz</span>
+            </button>
+          </div>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">ဒီနေ့ ညစာအတွက် ဘာဟင်းချက်ရမလဲရှင်။</h3>
+          <p class="text-body-md text-light-on-surface" data-design-text-token="body-md">အိမ်မှာ ကြက်သား၊ အာလူးနဲ့ ကြက်သွန်နီပဲ ရှိလို့ အိမ်သားတွေအတွက် အဆင်ပြေမယ့် ဟင်းချက်နည်းလေးတွေ အကြံပေးကြပါဦးနော်။</p>
+          <div class="rounded-sm overflow-hidden border border-light-outline-variant mt-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRDc3nMcCfkh1uuQJJlZ-T84si6oUZWbmR7C3KesG99sdmczY5F8mzHez7oLFKe7ZAVaqZTToU2kjdjq48elteZ0SuvYx4d8bLTWpPuobvYw99NT9gxS3nJksWoGw2MR35u0Mc22DM1Nv3EJTlcEEJIOSVEjHU_dIzPNzXXnGq4UEbA9Nmg90xx72xd2lXmMmu0K8Dw60SUpKobKfnWACtgP6S63QS4qaSlkdXJF3qoWHSbsSu8N6dgEh19flNVRRfjy7i" alt="ကြက်သားအာလူးဟင်း" class="w-full h-56 object-cover" data-stitch-original-src="9b5f5273135a6a69===../../images/myanmar_chicken_potato_curry.jpg">
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+          <div class="flex items-center gap-gutter-lg">
+            <button type="button" onclick="toggleReaction(this)" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+              <span class="tabular-nums" data-design-text-token="label-md">၄၂</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+              <span class="tabular-nums" data-design-text-token="label-md">၁၈ မှတ်ချက်</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <button type="button" aria-label="Save post" class="text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+            </button>
+            <button type="button" aria-label="Share post" class="text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+            </button>
+          </div>
+        </footer>
+      </article>
+
+      <!-- Post 2: Interactive Poll Post -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1X1tR4-QjpOGzHLc99d6vlJDZCZS2m1VSXb9jP1ho7IXCZo1NjIjZCZV5r5l75fEMhridPZ10T0j5wdEluqN7JnlNO2aWmFyLVuN4ArY-pRmQMxeCDXF3_5-zLtJU1Fr7q8pfgVJX0b5hQ7TO28WqM_zQqKIpV3CW8TUwrvZA1SXu8yF2hg5tFzeMJhMZGk4u-TD95lIXbQij7PDNSVF4nCFvgWaQ5ZG88Yp2uvRyN-VdGOJ2" alt="ကိုအောင်" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="498e2cdf3f702df8===../../images/avatar_koaung.jpg">
+            <div class="flex flex-col">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">ကိုအောင်</span>
+                <span class="text-label-md text-light-on-surface-variant" data-design-text-token="label-md">@koaung_family</span>
+              </div>
+              <span class="text-label-md text-light-on-surface-variant" data-design-text-token="label-md">လွန်ခဲ့သော ၁ နာရီ</span>
+            </div>
+          </div>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Household Management</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">အိမ်မှာ ညနေပိုင်း ပန်းကန်ဆေးတာဝန်ကို ဘယ်လိုအလှည့်ကျခွဲဝေကြသလဲ။</h3>
+          <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">ကျွန်တော်တို့အိမ်မှာတော့ သားသမီးတွေ စာကျက်ချိန်နဲ့ မတိုက်အောင် အချိန်ညှိပြီး ခွဲဝေချင်လို့ပါ။</p>
+
+          <!-- Poll Options -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-xs" id="poll-group">
+            <button type="button" onclick="votePoll(this)" class="poll-opt relative overflow-hidden text-left px-gutter-lg py-gutter-md rounded-sm border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary flex items-center justify-between">
+              <span class="relative z-10 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">တစ်ရက်ခြား အလှည့်ကျခွဲဝေသည်</span>
+              <span class="relative z-10 font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">၅၄%</span>
+            </button>
+            <button type="button" onclick="votePoll(this)" class="poll-opt relative overflow-hidden text-left px-gutter-lg py-gutter-md rounded-sm border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary flex items-center justify-between">
+              <span class="relative z-10 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">ဟင်းချက်သူက ပန်းကန်မဆေးရ (အခြားသူကူဆေး)</span>
+              <span class="relative z-10 font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">၃၂%</span>
+            </button>
+            <button type="button" onclick="votePoll(this)" class="poll-opt relative overflow-hidden text-left px-gutter-lg py-gutter-md rounded-sm border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary flex items-center justify-between">
+              <span class="relative z-10 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">မိသားစုဝင်အားလုံး အတူတူ ၁၅ မိနစ်ဝိုင်းသိမ်း</span>
+              <span class="relative z-10 font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">၁၄%</span>
+            </button>
+            <span class="text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">မဲပေးသူ စုစုပေါင်း ၁၂၈ ဦး</span>
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+          <div class="flex items-center gap-gutter-lg">
+            <button type="button" onclick="toggleReaction(this)" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+              <span class="tabular-nums" data-design-text-token="label-md">၈၅</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+              <span class="tabular-nums" data-design-text-token="label-md">၃၁ မှတ်ချက်</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <button type="button" aria-label="Save post" class="text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+            </button>
+          </div>
+        </footer>
+      </article>
+
+      <!-- Post 3: Anonymous Discussion -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-10 h-10 rounded-full bg-info-container text-on-info-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility_off</span>
+            </div>
+            <div class="flex flex-col">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">အမည်မဖော်လိုသူ မိသားစုဝင်</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container text-label-md" data-design-text-token="label-md">Anonymous</span>
+              </div>
+              <span class="text-label-md text-light-on-surface-variant" data-design-text-token="label-md">လွန်ခဲ့သော ၃ နာရီ</span>
+            </div>
+          </div>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">Family Finance</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">လစဉ်ဝင်ငွေထဲက စုဆောင်းငွေကို ဘယ်လိုခွဲထားကြသလဲ။</h3>
+          <p class="text-body-md text-light-on-surface" data-design-text-token="body-md">ကလေးကျောင်းစရိတ်နဲ့ အိမ်သုံးစရိတ်တွေကြားထဲမှာ အရေးပေါ်ရန်ပုံငွေလေးပါ စုဖြစ်အောင် အကြံကောင်းလေးတွေ မျှဝေပေးကြပါဦးရှင်။</p>
+        </div>
+
+        <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+          <div class="flex items-center gap-gutter-lg">
+            <button type="button" onclick="toggleReaction(this)" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+              <span class="tabular-nums" data-design-text-token="label-md">၅၆</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs text-label-md text-light-on-surface-variant hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+              <span class="tabular-nums" data-design-text-token="label-md">၂၉ မှတ်ချက်</span>
+            </button>
+          </div>
+          <button type="button" aria-label="Save post" class="text-light-on-surface-variant hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+          </button>
+        </footer>
+      </article>
+    </main>
+
+    <!-- Right Sidebar (Trending, Featured Members, Guidelines) -->
+    <aside class="hidden lg:flex lg:col-span-3 flex-col gap-gutter-xl sticky top-20">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">ရေပန်းစားနေသော ခေါင်းစဉ်များ</h2>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">#ညစာဟင်းလျာ</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">#မိသားစုတာဝန်</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">#စုဆောင်းငွေ</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">#ကလေးအာဟာရ</span>
+        </div>
+      </div>
+
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">တက်ကြွသော အဖွဲ့ဝင်များ</h2>
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJC0kde5dYv_NtQ8eisNAFEH_MJO3xQYvy-7AxARPIkHmCPj7v_4cKv172L5RHTiokBl6aZ0e8AlCZPZFRoaQgp6o7QVn6nwBiGtC4-xrYYTulc9n67VJpjKoftyL0AcJ8KzUIwMR1g29qEff-IjyNIPTDRQi5pK9UnkaobptCF5zo7G0DbEw6c79H2vQEHlrGSE6Yd8nymJzMOveBQcXdSFrGro1JLAUITrvL5WnOCBwh7XOS" alt="မေမေတစ်ယောက်" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="f98de1f8c669b3f5===../../images/avatar_maymay.jpg">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">မေမေတစ်ယောက်</span>
+                <span class="text-label-md text-light-on-surface-variant" data-design-text-token="label-md">ဟင်းချက်နည်း မျှဝေသူ</span>
+              </div>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+              <span data-design-text-token="label-md">Follow</span>
+            </button>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1X1tR4-QjpOGzHLc99d6vlJDZCZS2m1VSXb9jP1ho7IXCZo1NjIjZCZV5r5l75fEMhridPZ10T0j5wdEluqN7JnlNO2aWmFyLVuN4ArY-pRmQMxeCDXF3_5-zLtJU1Fr7q8pfgVJX0b5hQ7TO28WqM_zQqKIpV3CW8TUwrvZA1SXu8yF2hg5tFzeMJhMZGk4u-TD95lIXbQij7PDNSVF4nCFvgWaQ5ZG88Yp2uvRyN-VdGOJ2" alt="ကိုအောင်" class="w-9 h-9 rounded-full object-cover" data-stitch-original-src="498e2cdf3f702df8===../../images/avatar_koaung.jpg">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">ကိုအောင်</span>
+                <span class="text-label-md text-light-on-surface-variant" data-design-text-token="label-md">အိမ်မှုကိစ္စ ကူညီသူ</span>
+              </div>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+              <span data-design-text-token="label-md">Follow</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-light-secondary-container border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+          <h2 class="font-title text-title-md" data-design-text-token="title-md">အသိုင်းအဝိုင်း စည်းမျဉ်းများ</h2>
+        </div>
+        <p class="text-body-md text-light-on-secondary-container" data-design-text-token="body-md">တစ်ဦးကိုတစ်ဦး လေးစားစွာ ဆွေးနွေးပါ။ ကိုယ်ရေးကိုယ်တာ အချက်အလက်များကို ကာကွယ်ပါ။</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Post Composer Modal -->
+  <div id="composer-modal" hidden class="fixed inset-0 z-50 bg-soft-brown/50 flex items-center justify-center p-gutter-lg">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-xl w-full p-gutter-xl flex flex-col gap-gutter-lg shadow-lg">
+      <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+        <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">ဆွေးနွေးမှုအသစ် တင်မယ်</h2>
+        <button id="close-composer-btn" type="button" aria-label="Close" class="p-gutter-xs rounded-sm text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">ကဏ္ဍရွေးချယ်ပါ</span>
+          <select class="w-full px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface">
+            <option>Cooking &amp; Food</option>
+            <option>Parenting &amp; Children</option>
+            <option>Household Management</option>
+            <option>Family Finance</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">ခေါင်းစဉ်</span>
+          <input type="text" placeholder="ဆွေးနွေးလိုသည့် ခေါင်းစဉ်..." class="w-full px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">အကြောင်းအရာ</span>
+          <textarea rows="4" placeholder="သင့်အတွေ့အကြုံ သို့မဟုတ် မေးခွန်းကို ရေးသားပါ..." class="w-full px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface"></textarea>
+        </label>
+        <label class="flex items-center justify-between p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">အမည်မဖော်ဘဲ တင်မည် (Anonymous)</span>
+          <input type="checkbox" class="rounded-sm text-light-primary focus:ring-light-primary">
+        </label>
+      </div>
+      <div class="flex items-center justify-end gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+        <button id="cancel-composer-btn" type="button" class="px-gutter-lg py-gutter-sm rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-lg">
+          <span data-design-text-token="label-lg">ပယ်ဖျက်မယ်</span>
+        </button>
+        <button id="publish-composer-btn" type="button" class="px-gutter-xl py-gutter-sm rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">တင်မယ် (Publish)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav aria-label="Mobile bottom navigation" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-low border-t border-light-outline-variant h-16 grid grid-cols-5 items-center">
+    <a href="#home" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+      <span class="text-label-sm" data-design-text-token="label-sm">Home</span>
+    </a>
+    <a href="#community" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">forum</span>
+      <span class="text-label-sm" data-design-text-token="label-sm">Community</span>
+    </a>
+    <a href="#household" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">checklist</span>
+      <span class="text-label-sm" data-design-text-token="label-sm">Household</span>
+    </a>
+    <a href="#notifications" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+      <span class="text-label-sm" data-design-text-token="label-sm">Alerts</span>
+    </a>
+    <a href="#profile" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+      <span class="text-label-sm" data-design-text-token="label-sm">Profile</span>
+    </a>
+  </nav>
+
+  <script>
+    const modal = document.getElementById('composer-modal');
+    const openBtns = [document.getElementById('open-composer-btn'), document.getElementById('quick-compose-input')];
+    const closeBtns = [document.getElementById('close-composer-btn'), document.getElementById('cancel-composer-btn'), document.getElementById('publish-composer-btn')];
+    openBtns.forEach(btn => btn && btn.addEventListener('click', () => { modal.hidden = false; }));
+    closeBtns.forEach(btn => btn && btn.addEventListener('click', () => { modal.hidden = true; }));
+
+    function toggleReaction(btn) {
+      btn.classList.toggle('text-light-primary');
+      btn.classList.toggle('text-light-on-surface-variant');
+    }
+
+    function votePoll(btn) {
+      document.querySelectorAll('.poll-opt').forEach(opt => {
+        opt.classList.remove('border-light-primary', 'bg-light-primary-container');
+      });
+      btn.classList.add('border-light-primary', 'bg-light-primary-container');
+    }
+  </script>
+
+
+</body></html>
